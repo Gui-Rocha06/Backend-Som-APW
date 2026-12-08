@@ -1,0 +1,110 @@
+[
+  {
+    "nome": "A Viagem de Chihiro",
+    "genero": "Animação",
+    "sinopse": "Durante a mudança de sua família, Chihiro entra em um mundo mágico governado por espíritos e precisa trabalhar em uma casa de banhos para libertar seus pais.",
+    "imagem": "https://br.web.img3.acsta.net/pictures/210/527/21052756_20131024195513383.jpg",
+    "duração": "2 horas",
+    "ano de lançamento": "2004",
+    "nota": "5"
+  },
+  {
+    "nome": "Ponyo",
+    "genero": "Animação",
+    "sinopse": "Uma peixinha dourada que sonha em ser humana faz amizade com o pequeno Sosuke e desequilibra a harmonia entre o mar e a terra.",
+    "imagem": "https://m.media-amazon.com/images/I/61ry7KsRfIS._AC_SL1000_.jpg",
+    "duração": "2.3 horas",
+    "ano de lançamento": "2006",
+    "nota": "3"
+  },
+  {
+    "nome": "Homem de ferro 3",
+    "genero": "Ação",
+    "sinopse": "Tony Stark enfrenta o misterioso Mandarim e precisa reconstruir sua vida e sua armadura depois de perder tudo.",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFplKhdTvQOaI5KtsUcPvYEMP6IIyZaLF7-mSPh0klgA&s=10",
+    "duração": "3 horas",
+    "ano de lançamento": "2015",
+    "nota": "5"
+  },
+  {
+    "nome": "Vingadores",
+    "genero": "Ação",
+    "sinopse": "Nick Fury reúne os maiores heróis da Terra para impedir que Loki e um exército alienígena dominem o planeta.",
+    "imagem": "https://br.web.img3.acsta.net/c_310_420/medias/nmedia/18/89/43/82/20052140.jpg",
+    "duração": "3 horas",
+    "ano de lançamento": "2012",
+    "nota": "5"
+  },
+  {
+    "nome": "Eu sou o Rocky",
+    "genero": "Drama",
+    "sinopse": "A trajetória de superação por trás de um dos maiores ícones do boxe no cinema, dos primeiros treinos até a luta da sua vida.",
+    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+    "duração": "2,8 horas",
+    "ano de lançamento": "2026",
+    "nota": "5"
+  },
+  {
+    "nome": "A Forja",
+    "genero": "Drama",
+    "sinopse": "Um jovem sem rumo após o ensino médio recebe a mentoria de um empresário cristão e descobre propósito, disciplina e fé.",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjPPkghzoLA4691JFOnB1ep4Mt4C_EG6cuLdD-cDJDEQ&s",
+    "duração": "2 horas",
+    "ano de lançamento": "2024",
+    "nota": "5"
+  },
+  {
+    "nome": "Velozes e Furiosos 10",
+    "genero": "Ação",
+    "sinopse": "Dom Toretto e sua família enfrentam Dante, um inimigo movido por vingança que quer destruir tudo o que Dom ama.",
+    "imagem": "https://br.web.img2.acsta.net/pictures/23/05/16/22/53/0156803.jpg",
+    "duração": "3 horas",
+    "ano de lançamento": "2023",
+    "nota": "5"
+  },
+  {
+    "nome": "Interestelar",
+    "genero": "Ficção Científica",
+    "sinopse": "Um grupo de exploradores espaciais viaja através de um buraco de minhoca no espaço na tentativa de garantir a sobrevivência da humanidade.",
+    "imagem": "https://image.tmdb.org/t/p/w500/nCbkOyOMTEwlEV0LtCOvCnwEONA.jpg",
+    "duração": "2,8 horas",
+    "ano de lançamento": "2014",
+    "nota": "5"
+  },
+  {
+    "nome": "Matrix",
+    "genero": "Ficção Científica",
+    "sinopse": "Um programador descobre que a realidade em que vive é uma simulação criada por máquinas e se junta a uma rebelião para libertar a humanidade.",
+    "imagem": "https://image.tmdb.org/t/p/w500/lDqMDI3xpbB9UQRyeXfei0MXhqb.jpg",
+    "duração": "2,3 horas",
+    "ano de lançamento": "1999",
+    "nota": "5"
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "genero": "Drama",
+    "sinopse": "O patriarca de uma dinastia do crime organizado transfere o controle de seu império clandestino para seu filho mais novo relutante.",
+    "imagem": "https://image.tmdb.org/t/p/w500/oJagOzBu9Rdd9BrciseCm3U3MCU.jpg",
+    "duração": "2,9 horas",
+    "ano de lançamento": "1972",
+    "nota": "5"
+  },
+  {
+    "nome": "Parasita",
+    "genero": "Suspense",
+    "sinopse": "Uma família desempregada se infiltra gradualmente na rotina de uma família rica, desencadeando uma cadeia de acontecimentos imprevisíveis.",
+    "imagem": "https://image.tmdb.org/t/p/w500/igw938inb6Fy0YVcwIyxQ7Lu5FO.jpg",
+    "duração": "2,2 horas",
+    "ano de lançamento": "2019",
+    "nota": "4"
+  },
+  {
+    "nome": "Gladiador",
+    "genero": "Ação",
+    "sinopse": "Traído por um imperador corrupto, um respeitado general romano é reduzido à escravidão e luta nas arenas em busca de justiça.",
+    "imagem": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
+    "duração": "2,6 horas",
+    "ano de lançamento": "2000",
+    "nota": "4"
+  }
+]
