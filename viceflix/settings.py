@@ -13,6 +13,7 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 from datetime import timedelta
 from pathlib import Path
 import os
+import re
 import sys
 import dj_database_url
 from dotenv import load_dotenv
@@ -26,11 +27,28 @@ SECRET_KEY = os.environ.get('SECRET_KEY', 'dev-only-insecure-change-me')
 
 DEBUG = os.environ.get("DEBUG", "False").lower() == "true"
 
+def lista_do_ambiente(nome, padrao):
+    """Lê uma variável separada por vírgulas, ignorando espaços e aspas coladas por engano."""
+    return [
+        item.strip().strip("'\"").strip()
+        for item in os.environ.get(nome, padrao).split(",")
+        if item.strip().strip("'\"").strip()
+    ]
+
+
+def limpar_host(valor):
+    """Aceita "https://dominio.com/" e devolve só "dominio.com", como o Django espera."""
+    return re.sub(r"^https?://", "", valor).split("/")[0]
+
+
 ALLOWED_HOSTS = [
-    host.strip()
-    for host in os.environ.get("ALLOWED_HOSTS", "localhost,127.0.0.1,.up.railway.app").split(",")
-    if host.strip()
+    limpar_host(host)
+    for host in lista_do_ambiente("ALLOWED_HOSTS", "localhost,127.0.0.1,.up.railway.app")
 ]
+# Domínio público do serviço (o Railway define essa variável sozinho) e o host do healthcheck
+RAILWAY_PUBLIC_DOMAIN = os.environ.get("RAILWAY_PUBLIC_DOMAIN", "").strip()
+if RAILWAY_PUBLIC_DOMAIN:
+    ALLOWED_HOSTS += [RAILWAY_PUBLIC_DOMAIN, "healthcheck.railway.app"]
 
 # Application definition
 CSRF_TRUSTED_ORIGINS = [
@@ -168,12 +186,11 @@ STORAGES = {
 
 # Frontend Vue.js / Vite (desenvolvimento local e variável de ambiente)
 CORS_ALLOWED_ORIGINS = [
-    origin.strip()
-    for origin in os.environ.get(
+    origin.rstrip("/")  # "https://site.com/" com barra no final é recusado pelo django-cors-headers
+    for origin in lista_do_ambiente(
         "CORS_ALLOWED_ORIGINS",
         "http://localhost:5173,http://127.0.0.1:5173,http://localhost:8080,http://127.0.0.1:8080",
-    ).split(",")
-    if origin.strip()
+    )
 ]
 
 # Permite frontends publicados em domínios dinâmicos (ex.: Railway/Vercel) via regex

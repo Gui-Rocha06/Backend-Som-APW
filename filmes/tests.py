@@ -10,9 +10,20 @@ from rest_framework.test import APIClient
 from .models import Favorito, Filme
 
 
+class CatalogoInicialTests(TestCase):
+    def test_migrate_carrega_todos_os_filmes_do_json(self):
+        with open(settings.BASE_DIR / "filmes.json", encoding="utf-8") as arquivo:
+            titulos_json = {item["nome"] for item in json.load(arquivo)}
+
+        titulos_api = {f["titulo"] for f in APIClient().get("/api/filmes/").data}
+        self.assertEqual(titulos_api, titulos_json)
+
+
 class ViceFlixTests(TestCase):
     def setUp(self):
         self.api = APIClient()
+        # Cada teste parte de um catálogo vazio (a migração 0002 já carregou o filmes.json)
+        Filme.objects.all().delete()
         self.filme_sci_fi = Filme.objects.create(
             titulo="Matrix",
             sinopse="Realidade simulada por máquinas.",

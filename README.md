@@ -83,7 +83,7 @@ filmes.json           # catálogo de filmes (fonte única dos dados)
 python manage.py test -v 2
 ```
 
-O pipeline de CI em `.github/workflows/ci.yml` executa automaticamente `manage.py check`, verificação de migrações pendentes e `manage.py test -v 2` a cada `push` ou `pull_request` nas branches `main`, `master` e `dev`.
+O pipeline de CI em `.github/workflows/backend-ci.yml` (na raiz do repositório) executa automaticamente `manage.py check`, verificação de migrações pendentes e `manage.py test -v 2` a cada `push` ou `pull_request` nas branches `main`, `master` e `dev`.
 
 ---
 
@@ -133,7 +133,7 @@ O pipeline de CI em `.github/workflows/ci.yml` executa automaticamente `manage.p
 
 ## Deploy na Railway
 
-1. Crie um projeto na Railway com este repositório e adicione um banco **PostgreSQL** (a Railway cria a variável `DATABASE_URL`; referencie-a no serviço do backend).
+1. Crie um projeto na Railway com este repositório, defina **Root Directory = `/Backend`** nas configurações do serviço (o repositório também contém o frontend) e adicione um banco **PostgreSQL** (a Railway cria a variável `DATABASE_URL`; referencie-a no serviço do backend).
 2. Configure as variáveis do serviço:
    - `SECRET_KEY` = uma chave longa e aleatória
    - `DEBUG` = `False`
